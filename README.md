@@ -1,6 +1,6 @@
 # Helsinki City Bike App Backend
 
-This backend is built with Express.js a nodejs framework.
+This backend is built with Express.js a nodejs framework..
 
 ## Tables for SQL
 For my project I used PostgreSQL and created the following tables.
